@@ -10,9 +10,9 @@ Explorer et décrire les prix des denrées alimentaires sur les marchés du Sén
 - Fichier : wfp_food_prices_sen.csv, fourni par l'enseignant.
 
 ## Outils utilisés
--Python
--Pandas
--Google Colab
+- Python
+- Pandas
+- Google Colab
 
 ## Reproduction
 1. Ouvrir le notebook atelier1_prix_marches.ipynb.
